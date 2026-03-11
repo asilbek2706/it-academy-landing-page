@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IT Kursi | Amaliy Loyiha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="main-header">
+    <h1 class="logo-title" id="site-logo">IT Kursi</h1>
+    <nav id="navbar">
+        <ul class="nav-list">
+            <li><a href="#hero" class="nav-link is-active">Asosiy</a></li>
+            <li><a href="#about-us" class="nav-link">About</a></li>
+            <li><a href="#pricing" class="nav-link">Tariflar</a></li>
+            <li><a href="#media-lessons" class="nav-link">Darslar</a></li>
+            <li><a href="#registration" class="nav-link">Ariza</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="content-area">
+    <section id="hero" class="content-section">
+        <h1 class="section-title">"💻 Frontend Architect Kursi"</h1>
+        <p class="section-text">3 oyda frontend kursini biz bilan tugating...</p>
+    </section>
+
+    <section id="about-us" class="content-section">
+        <h3 class="section-title">Kursimiz haqida qisqacha:</h3>
+        <iframe class="media-item" width="560" height="315" src="https://www.youtube.com/embed/lkIFF4maKMU"
+                title="Intro" frameborder="0" allowfullscreen></iframe>
+        <p class="section-text"><i>Darslarimiz haqida video lavha.</i></p>
+    </section>
+
+    <section id="pricing" class="content-section">
+        <h2 class="section-title">Kurs tariflari:</h2>
+        <table class="data-table" id="pricing-table">
+            <thead class="table-head">
+            <tr>
+                <th>Tarif</th>
+                <th>Vaqt</th>
+                <th>Imkoniyat</th>
+                <th>Narx</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Oddiy</td>
+                <td>3 oy</td>
+                <td>HTML</td>
+                <td>500k</td>
+            </tr>
+            <tr id="best-offer">
+                <td>Premium</td>
+                <td>5 oy</td>
+                <td>HTML + Mentor + Ish</td>
+                <td>1mln</td>
+            </tr>
+            <tr>
+                <td>Standart</td>
+                <td>6 oy</td>
+                <td>Darslar + Mentor</td>
+                <td>500k</td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="media-lessons" class="content-section">
+        <h2 class="section-title">Dars namunalarini ko'ring:</h2>
+        <p class="section-text">Video darslik:</p>
+        <video controls class="media-item">
+            <source src="Video/video.mp4" type="video/mp4">
+        </video>
+        <p class="section-text">Audio darslik:</p>
+        <audio controls id="sample-audio">
+            <source src="Audio/musiqa.m4a" type="audio/mp3">
+        </audio>
+    </section>
+
+    <section id="registration" class="content-section">
+        <h2 class="section-title">Ariza qoldiring:</h2>
+        <form id="contact-form">
+            <fieldset class="form-group">
+                <legend id="form-legend">Shaxsiy ma'lumotlar:</legend>
+
+                <label for="name">Ismingiz:</label>
+                <input type="text" id="name" class="input-field" placeholder="Ismingizni kiriting" required>
+
+                <label for="phone">Tel:</label>
+                <input type="tel" id="phone" class="input-field" placeholder="+998" required>
+
+                <div class="radio-group">
+                    <label><b>Tarifni tanlang:</b></label><br>
+                    <input type="radio" id="r1" name="t" value="o"> <label for="r1">Oddiy</label>
+                    <input type="radio" id="r2" name="t" value="p"> <label for="r2">Premium</label>
+                </div>
+            </fieldset>
+
+            <textarea id="message" class="input-field" rows="4" placeholder="Nega biz?"></textarea>
+            <button type="submit" class="btn-submit" id="submit-btn">Yuborish</button>
+        </form>
+    </section>
+</main>
+
+<footer id="main-footer">
+    <p class="footer-text">&copy; 2026 Asilbek Karomatov tomonidan tayyorlandi.</p>
+</footer>
+
+</body>
+</html>
