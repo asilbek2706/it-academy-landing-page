@@ -87,7 +87,7 @@
     width: 100%;
     max-width: 500px;
     margin-top: 15px;
-    border-radius: 5px;
+    border-radius: 10px;
     display: block;
 }
 
@@ -105,7 +105,6 @@
     border: 1px solid #ccc;
     border-radius: 4px;
 }
-
 .radio-group {
     margin: 10px 0;
 }
