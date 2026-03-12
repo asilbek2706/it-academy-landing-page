@@ -3,110 +3,158 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>IT Kursi | Amaliy Loyiha</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <meta name="author" content="Asilbek Karomatov">
+    <meta name="description" content="Bu project IT kursi haqida boladi">
+    <title>IT Kurs | Amaliy Loyiha</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="favicon/favicon.png">
 </head>
 <body>
 
-<header id="main-header">
-    <h1 class="logo-title" id="site-logo">IT Kursi</h1>
-    <nav id="navbar">
-        <ul class="nav-list">
-            <li><a href="#hero" class="nav-link is-active">Asosiy</a></li>
-            <li><a href="#about-us" class="nav-link">About</a></li>
-            <li><a href="#pricing" class="nav-link">Tariflar</a></li>
-            <li><a href="#media-lessons" class="nav-link">Darslar</a></li>
-            <li><a href="#registration" class="nav-link">Ariza</a></li>
+<header class="main-header">
+    <h1 class="main-header__logo">IT Kurs</h1>
+    <nav class="navbar">
+        <ul class="navbar-items">
+            <li><a class="nav-link active" href="#asosiy">Asosiy</a></li>
+            <li><a class="nav-link" href="#about">Haqida</a></li>
+            <li><a class="nav-link" href="#tarif">Tariflar</a></li>
+            <li><a class="nav-link" href="#darslar">Darslar</a></li>
+            <li><a class="nav-link" href="#application">Ariza</a></li>
         </ul>
     </nav>
 </header>
 
-<main id="content-area">
-    <section id="hero" class="content-section">
-        <h1 class="section-title">"💻 Frontend Architect Kursi"</h1>
-        <p class="section-text">3 oyda frontend kursini biz bilan tugating...</p>
+<main class="container">
+    <section id="asosiy">
+        <h1>"💻 Frontend Architect Kursi"</h1>
+        <p>3 oyda frontend kursini biz bilan tugating...</p>
     </section>
-
-    <section id="about-us" class="content-section">
-        <h3 class="section-title">Kursimiz haqida qisqacha:</h3>
-        <iframe class="media-item" width="560" height="315" src="https://www.youtube.com/embed/lkIFF4maKMU"
-                title="Intro" frameborder="0" allowfullscreen></iframe>
-        <p class="section-text"><i>Darslarimiz haqida video lavha.</i></p>
+    <br>
+    <hr>
+    <section id="about">
+        <h2>Kursimiz haqida qisqacha:</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/lkIFF4maKMU?si=tcUqtm2fju5WP44v"
+                title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <p><i>Darslarimiz haqida video lavha.</i></p>
     </section>
-
-    <section id="pricing" class="content-section">
-        <h2 class="section-title">Kurs tariflari:</h2>
-        <table class="data-table" id="pricing-table">
-            <thead class="table-head">
-            <tr>
-                <th>Tarif</th>
-                <th>Vaqt</th>
-                <th>Imkoniyat</th>
-                <th>Narx</th>
-            </tr>
+    <br>
+    <hr>
+    <section id="tarif">
+        <h2>Kurs tariflari:</h2>
+        <table class="table-data">
+            <thead>
+                <tr>
+                    <th>Tarif</th>
+                    <th>Vaqt</th>
+                    <th>Imkoniyat</th>
+                    <th>Narx</th>
+                </tr>
             </thead>
             <tbody>
-            <tr>
-                <td>Oddiy</td>
-                <td>3 oy</td>
-                <td>HTML</td>
-                <td>500k</td>
-            </tr>
-            <tr id="best-offer">
-                <td>Premium</td>
-                <td>5 oy</td>
-                <td>HTML + Mentor + Ish</td>
-                <td>1mln</td>
-            </tr>
-            <tr>
-                <td>Standart</td>
-                <td>6 oy</td>
-                <td>Darslar + Mentor</td>
-                <td>500k</td>
-            </tr>
+                <tr>
+                    <td>
+                        Oddiy
+                    </td>
+                    <td>
+                        3 oy
+                    </td>
+                    <td>
+                        HTML
+                    </td>
+                    <td>
+                        500k
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Premium
+                    </td>
+                    <td>
+                        5 oy
+                    </td>
+                    <td>
+                        HTML + Mentor + Ish
+                    </td>
+                    <td>
+                        1mln
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Standart
+                    </td>
+                    <td>
+                        6 oy
+                    </td>
+                    <td>
+                        Darslar + Mentor
+                    </td>
+                    <td>
+                        500k
+                    </td>
+                </tr>
             </tbody>
         </table>
     </section>
 
-    <section id="media-lessons" class="content-section">
-        <h2 class="section-title">Dars namunalarini ko'ring:</h2>
-        <p class="section-text">Video darslik:</p>
-        <video controls class="media-item">
-            <source src="Video/video.mp4" type="video/mp4">
-        </video>
-        <p class="section-text">Audio darslik:</p>
-        <audio controls id="sample-audio">
-            <source src="Audio/musiqa.m4a" type="audio/mp3">
-        </audio>
+    <br>
+    <hr>
+
+    <section id="darslar">
+        <h2>Dars namunalarini ko'ring:</h2>
+        <div class="darslar-container">
+            <p>Video darslik:</p>
+            <video controls>
+                <source src="./Video/video.mp4" type="video/mp4">
+                Bu sizning brawseringizda ishlamaydi.
+            </video>
+        </div>
+        <div>
+            <h2>Audio darslik:</h2>
+            <audio controls>
+                <source src="./Audio/musiqa.m4a" type="audio/mp3">
+            </audio>
+        </div>
     </section>
 
-    <section id="registration" class="content-section">
-        <h2 class="section-title">Ariza qoldiring:</h2>
-        <form id="contact-form">
-            <fieldset class="form-group">
-                <legend id="form-legend">Shaxsiy ma'lumotlar:</legend>
+    <br>
+    <hr>
 
-                <label for="name">Ismingiz:</label>
-                <input type="text" id="name" class="input-field" placeholder="Ismingizni kiriting" required>
+    <section id="application">
+        <h2>Ariza qoldiring:</h2>
+        <form action="#">
+            <fieldset>
+                <legend>Shaxsiy ma'lumotlar:</legend>
 
-                <label for="phone">Tel:</label>
-                <input type="tel" id="phone" class="input-field" placeholder="+998" required>
+                <label for="name">Ismingiz:</label><br>
+                <input type="text" id="name" name="name" placeholder="Ismingiz" required><br>
 
-                <div class="radio-group">
-                    <label><b>Tarifni tanlang:</b></label><br>
-                    <input type="radio" id="r1" name="t" value="o"> <label for="r1">Oddiy</label>
-                    <input type="radio" id="r2" name="t" value="p"> <label for="r2">Premium</label>
-                </div>
+                <label for="phone">Tel:</label><br>
+                <input type="tel" id="phone" name="phone" placeholder="+998" required><br><br>
+
+                <label for="tarif"><b>Ta'rifni tanglang:</b></label><br>
+
+                <input type="radio" id="o" name="tarif" required>
+                <label for="o">Oddiy</label>
+
+                <input type="radio" id="p" name="tarif" required>
+                <label for="p">Premium</label>
+
             </fieldset>
 
-            <textarea id="message" class="input-field" rows="4" placeholder="Nega biz?"></textarea>
-            <button type="submit" class="btn-submit" id="submit-btn">Yuborish</button>
+            <textarea placeholder="Nega biz?" rows="10" cols="150"></textarea>
         </form>
     </section>
 </main>
 
-<footer id="main-footer">
-    <p class="footer-text">&copy; 2026 Asilbek Karomatov tomonidan tayyorlandi.</p>
+<br>
+<hr>
+
+<footer class="main-footer">
+    <p>&copy; Asilbek Karomatov tomonidan tayyorlandi.</p>
 </footer>
 
 </body>
